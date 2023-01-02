@@ -4,7 +4,7 @@ This data pack makes it Endermen no longer pick up most blocks.
 ### Holdable blocks compared to vanilla
 Note: Unchecked means that endermen are no longer able to pick up the blocks. Endermen can still pick up checked blocks.
 
-- [ ] "minecraft:dandelion",
+- [ ] "minecraft:dandelion"
 - [x] "minecraft:poppy
 - [x] "minecraft:blue_orchid
 - [x] "minecraft:allium
